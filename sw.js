@@ -1,4 +1,4 @@
-const CACHE='flycompare-monetization-stage1-v1';
+const CACHE='flycompare-monetization-stage2-v1';
 const PREFIX='flycompare-';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./privacy.html','./planning-service.html'];
 const appURL=new URL('./index.html',self.registration.scope);
