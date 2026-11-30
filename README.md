@@ -25,3 +25,11 @@ FlyCompare **does not retrieve live fares, issue tickets, make reservations or c
 6. Keep free GitHub Pages hosting and ownership; revisit costs only when traffic or a validated revenue opportunity justifies them.
 
 This is a plan, not evidence of visitors, revenue, partnerships or production certification.
+
+
+## Stage 116 — easier airport entry
+- Flight planner origin and destination fields accept a suggested city name or a three-letter IATA airport code.
+- Recognized city names are normalized to their IATA code for route summaries, shared search links, and saved recent searches.
+- Other syntactically valid three-letter codes remain usable; the short built-in city-name suggestion list is not presented as a complete airport database.
+- No external API, live fare feed, account, or paid service was introduced. Existing trip, budget, quote, and browser-local storage features were left in place.
+- Service worker cache version refreshed so installed PWA clients can receive the updated app shell. Offline operation still requires browser testing after deployment.
