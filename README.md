@@ -40,3 +40,10 @@ This is a plan, not evidence of visitors, revenue, partnerships or production ce
 - Added common city-name aliases (Cochin, Calicut, Trivandrum and Mangalore) that resolve to the corresponding three-letter airport codes.
 - Kept the existing three-letter code entry path, trip data formats, local-storage keys and free planning model unchanged.
 - Refreshed the PWA cache version. Verify the deployed page and offline behaviour in a browser before treating this stage as QA-complete.
+
+
+## Stage 118 — additional route shortcuts
+- Added one-tap route presets for Bhopal–Mumbai, Bengaluru–Delhi, Mumbai–Dubai, Hyderabad–Dubai, Chennai–Singapore and Bengaluru–Dubai.
+- Presets only fill the existing origin and destination fields; users still choose travel dates and other trip details and submit the existing planner form.
+- No fare feed, booking flow, external account, new storage key or paid feature was introduced.
+- Refreshed the service-worker cache version. Live deployment and browser testing remain pending.
