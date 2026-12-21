@@ -33,3 +33,10 @@ This is a plan, not evidence of visitors, revenue, partnerships or production ce
 - Other syntactically valid three-letter codes remain usable; the short built-in city-name suggestion list is not presented as a complete airport database.
 - No external API, live fare feed, account, or paid service was introduced. Existing trip, budget, quote, and browser-local storage features were left in place.
 - Service worker cache version refreshed so installed PWA clients can receive the updated app shell. Offline operation still requires browser testing after deployment.
+
+
+## Stage 117 — expanded airport coverage
+- Added city suggestions for additional Indian airports including Kochi, Kozhikode, Thiruvananthapuram, Varanasi, Amritsar, Srinagar, Patna, Ranchi, Bhubaneswar, Coimbatore, Mangaluru, Nagpur and Indore.
+- Added common city-name aliases (Cochin, Calicut, Trivandrum and Mangalore) that resolve to the corresponding three-letter airport codes.
+- Kept the existing three-letter code entry path, trip data formats, local-storage keys and free planning model unchanged.
+- Refreshed the PWA cache version. Verify the deployed page and offline behaviour in a browser before treating this stage as QA-complete.
