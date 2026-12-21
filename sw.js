@@ -1,4 +1,4 @@
-const CACHE='flycompare-stage117-airport-coverage-v1';
+const CACHE='flycompare-stage118-route-shortcuts-v1';
 const PREFIX='flycompare-';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon.svg','./privacy.html','./planning-service.html'];
 const appURL=new URL('./index.html',self.registration.scope);
