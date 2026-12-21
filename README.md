@@ -47,3 +47,10 @@ This is a plan, not evidence of visitors, revenue, partnerships or production ce
 - Presets only fill the existing origin and destination fields; users still choose travel dates and other trip details and submit the existing planner form.
 - No fare feed, booking flow, external account, new storage key or paid feature was introduced.
 - Refreshed the service-worker cache version. Live deployment and browser testing remain pending.
+
+
+## Stage 119 — clear route control
+- Added a Clear route button beside Swap airports in the trip planner.
+- Clear route empties only the From and To fields, refreshes their guidance text and places keyboard focus in the From field.
+- It does not erase saved searches, budget drafts, checklist progress, travel dates, or other app data.
+- Refreshed the service-worker cache version. Confirm the live GitHub Pages deployment and test the control in a browser before treating this stage as QA-complete.
